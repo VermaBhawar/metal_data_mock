@@ -1,0 +1,4010 @@
+{
+  "XAU": [
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 467225.28,
+      "open_price": 484439.81,
+      "high_price": 474711.28,
+      "low_price": 471649.96,
+      "price_gram_24k": 15272.63,
+      "price_gram_22k": 13989.73
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 487478.27,
+      "open_price": 494794.57,
+      "high_price": 496679.77,
+      "low_price": 467771.55,
+      "price_gram_24k": 15590.99,
+      "price_gram_22k": 14281.35
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478083.79,
+      "open_price": 489732.1,
+      "high_price": 493873.1,
+      "low_price": 461107.78,
+      "price_gram_24k": 15529.36,
+      "price_gram_22k": 14224.89
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480817.69,
+      "open_price": 478171.95,
+      "high_price": 484516.37,
+      "low_price": 459276.82,
+      "price_gram_24k": 15426.53,
+      "price_gram_22k": 14130.7
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 485517.72,
+      "open_price": 490336.34,
+      "high_price": 496889.69,
+      "low_price": 458735.99,
+      "price_gram_24k": 15546.44,
+      "price_gram_22k": 14240.54
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 470342.02,
+      "open_price": 477557.33,
+      "high_price": 477256.32,
+      "low_price": 468089.32,
+      "price_gram_24k": 15226.59,
+      "price_gram_22k": 13947.56
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 491681.77,
+      "open_price": 493206.98,
+      "high_price": 507444.48,
+      "low_price": 455770.39,
+      "price_gram_24k": 15479.68,
+      "price_gram_22k": 14179.39
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473092.09,
+      "open_price": 483613.06,
+      "high_price": 495465.35,
+      "low_price": 462444.3,
+      "price_gram_24k": 15310.62,
+      "price_gram_22k": 14024.53
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 481318.69,
+      "open_price": 483636.07,
+      "high_price": 495538.07,
+      "low_price": 458670.06,
+      "price_gram_24k": 15442.31,
+      "price_gram_22k": 14145.16
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 489548.07,
+      "open_price": 493573.25,
+      "high_price": 498401.65,
+      "low_price": 457134.9,
+      "price_gram_24k": 15457.53,
+      "price_gram_22k": 14159.1
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480870.07,
+      "open_price": 457674.28,
+      "high_price": 488429.07,
+      "low_price": 456429.02,
+      "price_gram_24k": 15127.61,
+      "price_gram_22k": 13856.89
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 463896.12,
+      "open_price": 460456.59,
+      "high_price": 469688.59,
+      "low_price": 461251.79,
+      "price_gram_24k": 15071.29,
+      "price_gram_22k": 13805.3
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 455889.46,
+      "open_price": 482369.25,
+      "high_price": 475588.57,
+      "low_price": 445415.88,
+      "price_gram_24k": 15082.97,
+      "price_gram_22k": 13816
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 467359.85,
+      "open_price": 465198.97,
+      "high_price": 490359.69,
+      "low_price": 452985.73,
+      "price_gram_24k": 15288.89,
+      "price_gram_22k": 14004.62
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473855.62,
+      "open_price": 461980.57,
+      "high_price": 485766.2,
+      "low_price": 466246.66,
+      "price_gram_24k": 15057.23,
+      "price_gram_22k": 13792.42
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 495045.2,
+      "open_price": 483556.67,
+      "high_price": 509072.03,
+      "low_price": 481325.83,
+      "price_gram_24k": 15557.16,
+      "price_gram_22k": 14250.36
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 476033.65,
+      "open_price": 466245.98,
+      "high_price": 477983.98,
+      "low_price": 448244.17,
+      "price_gram_24k": 15297.41,
+      "price_gram_22k": 14012.43
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 466644.85,
+      "open_price": 478790.77,
+      "high_price": 486015.16,
+      "low_price": 461435.87,
+      "price_gram_24k": 15342.05,
+      "price_gram_22k": 14053.32
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 491635.14,
+      "open_price": 494329.14,
+      "high_price": 502652.39,
+      "low_price": 454212.92,
+      "price_gram_24k": 15601.81,
+      "price_gram_22k": 14291.26
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 459752.61,
+      "open_price": 485956.43,
+      "high_price": 474388.56,
+      "low_price": 449810.47,
+      "price_gram_24k": 15290.14,
+      "price_gram_22k": 14005.77
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 455770.08,
+      "open_price": 460477.15,
+      "high_price": 481384.98,
+      "low_price": 443197.9,
+      "price_gram_24k": 15081.77,
+      "price_gram_22k": 13814.9
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 468814.66,
+      "open_price": 458190.41,
+      "high_price": 479916.44,
+      "low_price": 445301.06,
+      "price_gram_24k": 15087.84,
+      "price_gram_22k": 13820.46
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 489926.73,
+      "open_price": 477832.75,
+      "high_price": 500115.4,
+      "low_price": 452212.38,
+      "price_gram_24k": 15421.04,
+      "price_gram_22k": 14125.67
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 469007.61,
+      "open_price": 470966.11,
+      "high_price": 473575.89,
+      "low_price": 461760.54,
+      "price_gram_24k": 15000.2,
+      "price_gram_22k": 13740.18
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 472259.51,
+      "open_price": 486973.84,
+      "high_price": 497344.45,
+      "low_price": 458012.96,
+      "price_gram_24k": 15566.71,
+      "price_gram_22k": 14259.11
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 488906.58,
+      "open_price": 467870.48,
+      "high_price": 483298.02,
+      "low_price": 467894.89,
+      "price_gram_24k": 15442.22,
+      "price_gram_22k": 14145.07
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473192.84,
+      "open_price": 480067.03,
+      "high_price": 483219.1,
+      "low_price": 468483.51,
+      "price_gram_24k": 15113.19,
+      "price_gram_22k": 13843.68
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 466162.09,
+      "open_price": 459377.63,
+      "high_price": 489166.36,
+      "low_price": 466541.79,
+      "price_gram_24k": 15128.32,
+      "price_gram_22k": 13857.54
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 461269.72,
+      "open_price": 478656.19,
+      "high_price": 492131.44,
+      "low_price": 448509.61,
+      "price_gram_24k": 15180,
+      "price_gram_22k": 13904.88
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 485221,
+      "open_price": 469197.49,
+      "high_price": 491842.96,
+      "low_price": 468269.39,
+      "price_gram_24k": 15505.47,
+      "price_gram_22k": 14203.01
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 476665.94,
+      "open_price": 461649.37,
+      "high_price": 494435.93,
+      "low_price": 449719.95,
+      "price_gram_24k": 15174.78,
+      "price_gram_22k": 13900.1
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473782.26,
+      "open_price": 465941.32,
+      "high_price": 492100,
+      "low_price": 456062.9,
+      "price_gram_24k": 15076.29,
+      "price_gram_22k": 13809.88
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 479266.64,
+      "open_price": 473324.72,
+      "high_price": 492963.76,
+      "low_price": 449182.12,
+      "price_gram_24k": 15149.75,
+      "price_gram_22k": 13877.17
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 468763.34,
+      "open_price": 476209.13,
+      "high_price": 485015.97,
+      "low_price": 474032.73,
+      "price_gram_24k": 15299.23,
+      "price_gram_22k": 14014.09
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478343.76,
+      "open_price": 465716.89,
+      "high_price": 482215.52,
+      "low_price": 462538.19,
+      "price_gram_24k": 15247.41,
+      "price_gram_22k": 13966.63
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 481422.88,
+      "open_price": 472529.93,
+      "high_price": 483405.1,
+      "low_price": 450076.27,
+      "price_gram_24k": 15461.05,
+      "price_gram_22k": 14162.32
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473702.68,
+      "open_price": 462457.65,
+      "high_price": 500348.53,
+      "low_price": 447571.65,
+      "price_gram_24k": 15403.68,
+      "price_gram_22k": 14109.77
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 471783.7,
+      "open_price": 477217.53,
+      "high_price": 502265.58,
+      "low_price": 467971.12,
+      "price_gram_24k": 15507.36,
+      "price_gram_22k": 14204.74
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 459269.95,
+      "open_price": 466085.88,
+      "high_price": 474027.92,
+      "low_price": 445908.31,
+      "price_gram_24k": 15202.15,
+      "price_gram_22k": 13925.17
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 454488.91,
+      "open_price": 471781.86,
+      "high_price": 483420.36,
+      "low_price": 461802.01,
+      "price_gram_24k": 15005.07,
+      "price_gram_22k": 13744.64
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 496198.62,
+      "open_price": 467372.15,
+      "high_price": 511902.22,
+      "low_price": 473419.65,
+      "price_gram_24k": 15560.35,
+      "price_gram_22k": 14253.28
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480329.18,
+      "open_price": 473050.53,
+      "high_price": 499939.04,
+      "low_price": 445350.56,
+      "price_gram_24k": 15308.2,
+      "price_gram_22k": 14022.31
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 465094.42,
+      "open_price": 471899.59,
+      "high_price": 477504.24,
+      "low_price": 457100.78,
+      "price_gram_24k": 15256.65,
+      "price_gram_22k": 13975.09
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 474918,
+      "open_price": 479187.26,
+      "high_price": 495105.51,
+      "low_price": 455205.64,
+      "price_gram_24k": 15440.77,
+      "price_gram_22k": 14143.75
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 459138.49,
+      "open_price": 476288.95,
+      "high_price": 484306.07,
+      "low_price": 459995.9,
+      "price_gram_24k": 15091.37,
+      "price_gram_22k": 13823.69
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 484397.36,
+      "open_price": 468747.83,
+      "high_price": 495176.15,
+      "low_price": 473046.37,
+      "price_gram_24k": 15431.83,
+      "price_gram_22k": 14135.56
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 454771.39,
+      "open_price": 465877.46,
+      "high_price": 470573.04,
+      "low_price": 453129.61,
+      "price_gram_24k": 15130.77,
+      "price_gram_22k": 13859.79
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 471978.77,
+      "open_price": 471846.35,
+      "high_price": 471934.28,
+      "low_price": 448001.97,
+      "price_gram_24k": 15208.35,
+      "price_gram_22k": 13930.85
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 472419.47,
+      "open_price": 474262.06,
+      "high_price": 512995.01,
+      "low_price": 457684.62,
+      "price_gram_24k": 15575,
+      "price_gram_22k": 14266.7
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 477725.42,
+      "open_price": 471853.11,
+      "high_price": 480266.79,
+      "low_price": 446003.45,
+      "price_gram_24k": 15357.18,
+      "price_gram_22k": 14067.18
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473379.61,
+      "open_price": 474531.97,
+      "high_price": 493156.07,
+      "low_price": 472893.41,
+      "price_gram_24k": 15332.16,
+      "price_gram_22k": 14044.26
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 496862.19,
+      "open_price": 472086.13,
+      "high_price": 493720.54,
+      "low_price": 477322.45,
+      "price_gram_24k": 15603.48,
+      "price_gram_22k": 14292.79
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 486719.21,
+      "open_price": 487707.98,
+      "high_price": 500197.67,
+      "low_price": 461023.52,
+      "price_gram_24k": 15594.69,
+      "price_gram_22k": 14284.74
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478661.06,
+      "open_price": 483837.7,
+      "high_price": 497538.31,
+      "low_price": 451318.91,
+      "price_gram_24k": 15493.52,
+      "price_gram_22k": 14192.06
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 481761.6,
+      "open_price": 490415.14,
+      "high_price": 489509.96,
+      "low_price": 477003.22,
+      "price_gram_24k": 15416.22,
+      "price_gram_22k": 14121.26
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 460348.71,
+      "open_price": 487165.55,
+      "high_price": 500700.03,
+      "low_price": 448911.34,
+      "price_gram_24k": 15289.08,
+      "price_gram_22k": 14004.8
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 489379.48,
+      "open_price": 488550.87,
+      "high_price": 491317.36,
+      "low_price": 475235.54,
+      "price_gram_24k": 15543.97,
+      "price_gram_22k": 14238.28
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 479922.45,
+      "open_price": 480517.64,
+      "high_price": 486889.6,
+      "low_price": 460695.08,
+      "price_gram_24k": 15127.66,
+      "price_gram_22k": 13856.94
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 479119.54,
+      "open_price": 467100.69,
+      "high_price": 504562.57,
+      "low_price": 468276.52,
+      "price_gram_24k": 15431.37,
+      "price_gram_22k": 14135.13
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 475133.7,
+      "open_price": 465615.99,
+      "high_price": 489006.6,
+      "low_price": 459675.23,
+      "price_gram_24k": 15392.74,
+      "price_gram_22k": 14099.75
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 476991.96,
+      "open_price": 471725.22,
+      "high_price": 479953.77,
+      "low_price": 467182.68,
+      "price_gram_24k": 15339.5,
+      "price_gram_22k": 14050.98
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 470209.01,
+      "open_price": 463602.21,
+      "high_price": 493574.69,
+      "low_price": 450695.53,
+      "price_gram_24k": 15333.08,
+      "price_gram_22k": 14045.1
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 497832.58,
+      "open_price": 481464.75,
+      "high_price": 512626.46,
+      "low_price": 456093.42,
+      "price_gram_24k": 15568.7,
+      "price_gram_22k": 14260.93
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 472234.67,
+      "open_price": 456723.12,
+      "high_price": 492910.67,
+      "low_price": 442352.94,
+      "price_gram_24k": 15184.69,
+      "price_gram_22k": 13909.18
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 470322.11,
+      "open_price": 488522.66,
+      "high_price": 501693.22,
+      "low_price": 456101.81,
+      "price_gram_24k": 15360.34,
+      "price_gram_22k": 14070.07
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478212.25,
+      "open_price": 461535.76,
+      "high_price": 480748.31,
+      "low_price": 460475.98,
+      "price_gram_24k": 15383.19,
+      "price_gram_22k": 14091
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 484967.3,
+      "open_price": 465354.41,
+      "high_price": 505564.33,
+      "low_price": 479729.8,
+      "price_gram_24k": 15480.93,
+      "price_gram_22k": 14180.53
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 461727.6,
+      "open_price": 457288.11,
+      "high_price": 470126.26,
+      "low_price": 461704.54,
+      "price_gram_24k": 15076.03,
+      "price_gram_22k": 13809.64
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480466.22,
+      "open_price": 468877.11,
+      "high_price": 508795.71,
+      "low_price": 457760.92,
+      "price_gram_24k": 15425.36,
+      "price_gram_22k": 14129.63
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 456969.15,
+      "open_price": 475162.13,
+      "high_price": 483409.44,
+      "low_price": 464037.41,
+      "price_gram_24k": 15012.99,
+      "price_gram_22k": 13751.9
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 481320.15,
+      "open_price": 459949.4,
+      "high_price": 484362.46,
+      "low_price": 443894.62,
+      "price_gram_24k": 15041.54,
+      "price_gram_22k": 13778.05
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 467634.02,
+      "open_price": 485140.91,
+      "high_price": 479232.85,
+      "low_price": 466507.68,
+      "price_gram_24k": 15195.53,
+      "price_gram_22k": 13919.11
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 479377.65,
+      "open_price": 469806.26,
+      "high_price": 491650.88,
+      "low_price": 456264.02,
+      "price_gram_24k": 14998.6,
+      "price_gram_22k": 13738.72
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 484719.65,
+      "open_price": 469699.83,
+      "high_price": 493039.36,
+      "low_price": 450269.33,
+      "price_gram_24k": 15282.79,
+      "price_gram_22k": 13999.04
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 464061.94,
+      "open_price": 473227.18,
+      "high_price": 475795.17,
+      "low_price": 445093.01,
+      "price_gram_24k": 15270.65,
+      "price_gram_22k": 13987.92
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 460603.08,
+      "open_price": 473016.83,
+      "high_price": 465221.37,
+      "low_price": 458015.96,
+      "price_gram_24k": 14998.27,
+      "price_gram_22k": 13738.42
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480100.51,
+      "open_price": 475666.4,
+      "high_price": 505349.12,
+      "low_price": 460646.89,
+      "price_gram_24k": 15505.79,
+      "price_gram_22k": 14203.3
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 486521.2,
+      "open_price": 479072.75,
+      "high_price": 487398.39,
+      "low_price": 461357.37,
+      "price_gram_24k": 15359.91,
+      "price_gram_22k": 14069.68
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480587.4,
+      "open_price": 469190.4,
+      "high_price": 499146.48,
+      "low_price": 463895.33,
+      "price_gram_24k": 15311.68,
+      "price_gram_22k": 14025.5
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 481121.44,
+      "open_price": 474553.52,
+      "high_price": 490498.53,
+      "low_price": 480411.17,
+      "price_gram_24k": 15529.2,
+      "price_gram_22k": 14224.75
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 475318.05,
+      "open_price": 475396.35,
+      "high_price": 497829.55,
+      "low_price": 459262.67,
+      "price_gram_24k": 15382.31,
+      "price_gram_22k": 14090.2
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 474495.26,
+      "open_price": 470699.97,
+      "high_price": 480864.89,
+      "low_price": 466190.03,
+      "price_gram_24k": 15275.73,
+      "price_gram_22k": 13992.57
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 460412.02,
+      "open_price": 459656.06,
+      "high_price": 496460.81,
+      "low_price": 444710.97,
+      "price_gram_24k": 15261.8,
+      "price_gram_22k": 13979.81
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 458195.28,
+      "open_price": 462564.84,
+      "high_price": 494191.04,
+      "low_price": 456267.44,
+      "price_gram_24k": 15012.29,
+      "price_gram_22k": 13751.26
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478648.78,
+      "open_price": 475401.54,
+      "high_price": 490697.55,
+      "low_price": 463049.7,
+      "price_gram_24k": 15555.85,
+      "price_gram_22k": 14249.16
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478312.64,
+      "open_price": 474784.39,
+      "high_price": 468932.18,
+      "low_price": 455900.35,
+      "price_gram_24k": 15120.13,
+      "price_gram_22k": 13850.04
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 493987.45,
+      "open_price": 473189.83,
+      "high_price": 503675.08,
+      "low_price": 473775.52,
+      "price_gram_24k": 15580.89,
+      "price_gram_22k": 14272.1
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 478481.95,
+      "open_price": 466762.86,
+      "high_price": 494543.45,
+      "low_price": 459552.06,
+      "price_gram_24k": 15242.59,
+      "price_gram_22k": 13962.21
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 462019.49,
+      "open_price": 465123.12,
+      "high_price": 499265.73,
+      "low_price": 461768.6,
+      "price_gram_24k": 15246.79,
+      "price_gram_22k": 13966.06
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 474802.37,
+      "open_price": 489622.29,
+      "high_price": 501910.83,
+      "low_price": 469845.39,
+      "price_gram_24k": 15363.75,
+      "price_gram_22k": 14073.19
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 475810.69,
+      "open_price": 475299.49,
+      "high_price": 492354.96,
+      "low_price": 465435.26,
+      "price_gram_24k": 15332.67,
+      "price_gram_22k": 14044.73
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473850.41,
+      "open_price": 472755.17,
+      "high_price": 482638.96,
+      "low_price": 466866.88,
+      "price_gram_24k": 15323.32,
+      "price_gram_22k": 14036.16
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 491963.17,
+      "open_price": 487700.79,
+      "high_price": 492203.55,
+      "low_price": 451201.48,
+      "price_gram_24k": 15385.81,
+      "price_gram_22k": 14093.4
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 473192.81,
+      "open_price": 466713.27,
+      "high_price": 495207.78,
+      "low_price": 461846.57,
+      "price_gram_24k": 15025.96,
+      "price_gram_22k": 13763.78
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 471225.05,
+      "open_price": 465338.13,
+      "high_price": 475656.65,
+      "low_price": 447606.33,
+      "price_gram_24k": 15305.3,
+      "price_gram_22k": 14019.65
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 463238.73,
+      "open_price": 459307.04,
+      "high_price": 471763.61,
+      "low_price": 463675.53,
+      "price_gram_24k": 15157.09,
+      "price_gram_22k": 13883.89
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 477277.23,
+      "open_price": 485471,
+      "high_price": 502106.7,
+      "low_price": 452862.83,
+      "price_gram_24k": 15463.86,
+      "price_gram_22k": 14164.9
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 470807.12,
+      "open_price": 466738.47,
+      "high_price": 475388.17,
+      "low_price": 466978.67,
+      "price_gram_24k": 15132.29,
+      "price_gram_22k": 13861.18
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 480646.75,
+      "open_price": 477244.35,
+      "high_price": 486542.84,
+      "low_price": 459979.71,
+      "price_gram_24k": 15103.66,
+      "price_gram_22k": 13834.95
+    },
+    {
+      "metal": "XAU",
+      "currency": "INR",
+      "prev_close_price": 469307.25,
+      "open_price": 454028.25,
+      "high_price": 468383.92,
+      "low_price": 440538.19,
+      "price_gram_24k": 15089.94,
+      "price_gram_22k": 13822.39
+    }
+  ],
+  "XAG": [
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59350.74,
+      "open_price": 61293.53,
+      "high_price": 60793.48,
+      "low_price": 59426.06,
+      "price_gram_24k": 1948.22,
+      "price_gram_22k": 1784.57
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59267.47,
+      "open_price": 60158.38,
+      "high_price": 63827.73,
+      "low_price": 59607.16,
+      "price_gram_24k": 1964.95,
+      "price_gram_22k": 1799.89
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62648.22,
+      "open_price": 60263.73,
+      "high_price": 62874.18,
+      "low_price": 58370.25,
+      "price_gram_24k": 1962.43,
+      "price_gram_22k": 1797.59
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59945.7,
+      "open_price": 61619.97,
+      "high_price": 60120.02,
+      "low_price": 58461.13,
+      "price_gram_24k": 1926.32,
+      "price_gram_22k": 1764.51
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58533.58,
+      "open_price": 58675.4,
+      "high_price": 60453.69,
+      "low_price": 56981.04,
+      "price_gram_24k": 1944.4,
+      "price_gram_22k": 1781.07
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59337.66,
+      "open_price": 59967.36,
+      "high_price": 61054.77,
+      "low_price": 56466.2,
+      "price_gram_24k": 1929.56,
+      "price_gram_22k": 1767.48
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59128.96,
+      "open_price": 61433.49,
+      "high_price": 60913.21,
+      "low_price": 58159.7,
+      "price_gram_24k": 1921.66,
+      "price_gram_22k": 1760.24
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59322.33,
+      "open_price": 58721.1,
+      "high_price": 63831.62,
+      "low_price": 59121.41,
+      "price_gram_24k": 1954.68,
+      "price_gram_22k": 1790.49
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61454.55,
+      "open_price": 59288.06,
+      "high_price": 62869.35,
+      "low_price": 60510.52,
+      "price_gram_24k": 1967.55,
+      "price_gram_22k": 1802.28
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59528.67,
+      "open_price": 60734.35,
+      "high_price": 60613.81,
+      "low_price": 58153.09,
+      "price_gram_24k": 1929.59,
+      "price_gram_22k": 1767.5
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62415.68,
+      "open_price": 63022.04,
+      "high_price": 64546.8,
+      "low_price": 58352.26,
+      "price_gram_24k": 1984.34,
+      "price_gram_22k": 1817.66
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60289.46,
+      "open_price": 59202.83,
+      "high_price": 61188.86,
+      "low_price": 59284.43,
+      "price_gram_24k": 1959.26,
+      "price_gram_22k": 1794.68
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62240.29,
+      "open_price": 61003.49,
+      "high_price": 60881.5,
+      "low_price": 56650.83,
+      "price_gram_24k": 1953.39,
+      "price_gram_22k": 1789.31
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58628.88,
+      "open_price": 60210.31,
+      "high_price": 60182.56,
+      "low_price": 56035.09,
+      "price_gram_24k": 1932.04,
+      "price_gram_22k": 1769.75
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60778.92,
+      "open_price": 61460.87,
+      "high_price": 62943.18,
+      "low_price": 57814.61,
+      "price_gram_24k": 1977.45,
+      "price_gram_22k": 1811.34
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59964.98,
+      "open_price": 60965.22,
+      "high_price": 62235.95,
+      "low_price": 58511.29,
+      "price_gram_24k": 1982.48,
+      "price_gram_22k": 1815.95
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61565.65,
+      "open_price": 59980.53,
+      "high_price": 63571.77,
+      "low_price": 61184.83,
+      "price_gram_24k": 1975.66,
+      "price_gram_22k": 1809.7
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60364.81,
+      "open_price": 63094.09,
+      "high_price": 62951.39,
+      "low_price": 57751.97,
+      "price_gram_24k": 1978.82,
+      "price_gram_22k": 1812.6
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62013.22,
+      "open_price": 60657.29,
+      "high_price": 62665.88,
+      "low_price": 57883.75,
+      "price_gram_24k": 1943.82,
+      "price_gram_22k": 1780.54
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62468.17,
+      "open_price": 63013.19,
+      "high_price": 62816.29,
+      "low_price": 58740.09,
+      "price_gram_24k": 1972.84,
+      "price_gram_22k": 1807.12
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58627.88,
+      "open_price": 62173.77,
+      "high_price": 63650.96,
+      "low_price": 57088.59,
+      "price_gram_24k": 1943.22,
+      "price_gram_22k": 1779.99
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62735.27,
+      "open_price": 60406.64,
+      "high_price": 63902.32,
+      "low_price": 57961.92,
+      "price_gram_24k": 1982.86,
+      "price_gram_22k": 1816.3
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60872.09,
+      "open_price": 61798.42,
+      "high_price": 60602.11,
+      "low_price": 60041.78,
+      "price_gram_24k": 1950.17,
+      "price_gram_22k": 1786.36
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61563.98,
+      "open_price": 60399.85,
+      "high_price": 61879.1,
+      "low_price": 57300.24,
+      "price_gram_24k": 1956.89,
+      "price_gram_22k": 1792.51
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59414.79,
+      "open_price": 59723.31,
+      "high_price": 60596.26,
+      "low_price": 60283.97,
+      "price_gram_24k": 1953.86,
+      "price_gram_22k": 1789.74
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60094.31,
+      "open_price": 62955.37,
+      "high_price": 62619.14,
+      "low_price": 59215.79,
+      "price_gram_24k": 1981.73,
+      "price_gram_22k": 1815.26
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61411.69,
+      "open_price": 58950.57,
+      "high_price": 61868.97,
+      "low_price": 56194.13,
+      "price_gram_24k": 1933.29,
+      "price_gram_22k": 1770.89
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60417.7,
+      "open_price": 58875.22,
+      "high_price": 63211.5,
+      "low_price": 60413.19,
+      "price_gram_24k": 1958.82,
+      "price_gram_22k": 1794.28
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61485.34,
+      "open_price": 60589.75,
+      "high_price": 63857.06,
+      "low_price": 60175.71,
+      "price_gram_24k": 1973.57,
+      "price_gram_22k": 1807.79
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58898.61,
+      "open_price": 60817.77,
+      "high_price": 60639.34,
+      "low_price": 57535.56,
+      "price_gram_24k": 1941.12,
+      "price_gram_22k": 1778.07
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60175.81,
+      "open_price": 58943.33,
+      "high_price": 62968.6,
+      "low_price": 56422.8,
+      "price_gram_24k": 1940.15,
+      "price_gram_22k": 1777.18
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61976.43,
+      "open_price": 60873.52,
+      "high_price": 61180.23,
+      "low_price": 60840.67,
+      "price_gram_24k": 1973.5,
+      "price_gram_22k": 1807.73
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59745.14,
+      "open_price": 60134.83,
+      "high_price": 62400.01,
+      "low_price": 58333.12,
+      "price_gram_24k": 1957.07,
+      "price_gram_22k": 1792.68
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62692.45,
+      "open_price": 61399.29,
+      "high_price": 64046.7,
+      "low_price": 60759.24,
+      "price_gram_24k": 1985.98,
+      "price_gram_22k": 1819.16
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61799.99,
+      "open_price": 59799.41,
+      "high_price": 60866.82,
+      "low_price": 58628.25,
+      "price_gram_24k": 1962.85,
+      "price_gram_22k": 1797.97
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 57746.31,
+      "open_price": 59531.11,
+      "high_price": 61315.99,
+      "low_price": 57089.48,
+      "price_gram_24k": 1919.2,
+      "price_gram_22k": 1757.99
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60415.71,
+      "open_price": 59202.4,
+      "high_price": 61877.92,
+      "low_price": 58957.09,
+      "price_gram_24k": 1939.16,
+      "price_gram_22k": 1776.27
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60969.19,
+      "open_price": 60657.71,
+      "high_price": 62154.86,
+      "low_price": 59277.33,
+      "price_gram_24k": 1915.08,
+      "price_gram_22k": 1754.21
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 57837.71,
+      "open_price": 58852.59,
+      "high_price": 60636.57,
+      "low_price": 56693.31,
+      "price_gram_24k": 1919.67,
+      "price_gram_22k": 1758.42
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62177.35,
+      "open_price": 62156.4,
+      "high_price": 61545.39,
+      "low_price": 57835.31,
+      "price_gram_24k": 1957.21,
+      "price_gram_22k": 1792.8
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59637.69,
+      "open_price": 61926.32,
+      "high_price": 62008.85,
+      "low_price": 56706.09,
+      "price_gram_24k": 1946.07,
+      "price_gram_22k": 1782.6
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61346.05,
+      "open_price": 58355.45,
+      "high_price": 60318.03,
+      "low_price": 58521.33,
+      "price_gram_24k": 1926.27,
+      "price_gram_22k": 1764.46
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59214.67,
+      "open_price": 59983.56,
+      "high_price": 63362.38,
+      "low_price": 57243.4,
+      "price_gram_24k": 1972.13,
+      "price_gram_22k": 1806.47
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60817.58,
+      "open_price": 61005.65,
+      "high_price": 64037.93,
+      "low_price": 57748.49,
+      "price_gram_24k": 1955.46,
+      "price_gram_22k": 1791.2
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61022.62,
+      "open_price": 60932.82,
+      "high_price": 62026.57,
+      "low_price": 56395.97,
+      "price_gram_24k": 1939.96,
+      "price_gram_22k": 1777
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60952.86,
+      "open_price": 60174.98,
+      "high_price": 63393.96,
+      "low_price": 58524.98,
+      "price_gram_24k": 1939.99,
+      "price_gram_22k": 1777.03
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62288.46,
+      "open_price": 61561.27,
+      "high_price": 62371.57,
+      "low_price": 59210.99,
+      "price_gram_24k": 1976.98,
+      "price_gram_22k": 1810.91
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60930.5,
+      "open_price": 62887.49,
+      "high_price": 64615.48,
+      "low_price": 57492.58,
+      "price_gram_24k": 1981.91,
+      "price_gram_22k": 1815.43
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60185.06,
+      "open_price": 60216.87,
+      "high_price": 61402.13,
+      "low_price": 59208.51,
+      "price_gram_24k": 1945.35,
+      "price_gram_22k": 1781.94
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62906.36,
+      "open_price": 61326.15,
+      "high_price": 63118.73,
+      "low_price": 58498.1,
+      "price_gram_24k": 1987.69,
+      "price_gram_22k": 1820.72
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59081.52,
+      "open_price": 61753.7,
+      "high_price": 62406.46,
+      "low_price": 60554.25,
+      "price_gram_24k": 1967.64,
+      "price_gram_22k": 1802.36
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59878.41,
+      "open_price": 59226.95,
+      "high_price": 63158.02,
+      "low_price": 57781,
+      "price_gram_24k": 1922.53,
+      "price_gram_22k": 1761.04
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60309.08,
+      "open_price": 59964.05,
+      "high_price": 62387.2,
+      "low_price": 58065.68,
+      "price_gram_24k": 1940.29,
+      "price_gram_22k": 1777.31
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59947.2,
+      "open_price": 62717.8,
+      "high_price": 61690.85,
+      "low_price": 60606.83,
+      "price_gram_24k": 1983.5,
+      "price_gram_22k": 1816.89
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60753.07,
+      "open_price": 61994.31,
+      "high_price": 61809.46,
+      "low_price": 57524.57,
+      "price_gram_24k": 1969.27,
+      "price_gram_22k": 1803.85
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60259.79,
+      "open_price": 60763.16,
+      "high_price": 63242.07,
+      "low_price": 57137.19,
+      "price_gram_24k": 1966.45,
+      "price_gram_22k": 1801.27
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60531.49,
+      "open_price": 59953.62,
+      "high_price": 60941.71,
+      "low_price": 58677.33,
+      "price_gram_24k": 1955.71,
+      "price_gram_22k": 1791.43
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59949.22,
+      "open_price": 58474.12,
+      "high_price": 60515.93,
+      "low_price": 55891.01,
+      "price_gram_24k": 1920.02,
+      "price_gram_22k": 1758.74
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61409.2,
+      "open_price": 59805.06,
+      "high_price": 63570.54,
+      "low_price": 59623.41,
+      "price_gram_24k": 1979.29,
+      "price_gram_22k": 1813.03
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59022.24,
+      "open_price": 58144.33,
+      "high_price": 61820.37,
+      "low_price": 59355.41,
+      "price_gram_24k": 1914.77,
+      "price_gram_22k": 1753.93
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62096.95,
+      "open_price": 61856.21,
+      "high_price": 63333.43,
+      "low_price": 59017.13,
+      "price_gram_24k": 1981.33,
+      "price_gram_22k": 1814.9
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59729.09,
+      "open_price": 59950.29,
+      "high_price": 61356.73,
+      "low_price": 56923.28,
+      "price_gram_24k": 1935.04,
+      "price_gram_22k": 1772.5
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62193.33,
+      "open_price": 59280.07,
+      "high_price": 64672.49,
+      "low_price": 58736.59,
+      "price_gram_24k": 1972.47,
+      "price_gram_22k": 1806.78
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60227.13,
+      "open_price": 61898.69,
+      "high_price": 61989.44,
+      "low_price": 57484.99,
+      "price_gram_24k": 1936.09,
+      "price_gram_22k": 1773.46
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60167.42,
+      "open_price": 59775.49,
+      "high_price": 61584.93,
+      "low_price": 57524.32,
+      "price_gram_24k": 1940.93,
+      "price_gram_22k": 1777.89
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59135.17,
+      "open_price": 58233.14,
+      "high_price": 63130.24,
+      "low_price": 58841.48,
+      "price_gram_24k": 1924.4,
+      "price_gram_22k": 1762.75
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59144.74,
+      "open_price": 59766.25,
+      "high_price": 61971.37,
+      "low_price": 57997.41,
+      "price_gram_24k": 1956.14,
+      "price_gram_22k": 1791.82
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60131.51,
+      "open_price": 62137.62,
+      "high_price": 63030.38,
+      "low_price": 58451.26,
+      "price_gram_24k": 1977.42,
+      "price_gram_22k": 1811.32
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62168.95,
+      "open_price": 60051.49,
+      "high_price": 61266.94,
+      "low_price": 58849.23,
+      "price_gram_24k": 1946.82,
+      "price_gram_22k": 1783.29
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61142.42,
+      "open_price": 58563.07,
+      "high_price": 62829.7,
+      "low_price": 59476.23,
+      "price_gram_24k": 1944.43,
+      "price_gram_22k": 1781.1
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60094.08,
+      "open_price": 57444.79,
+      "high_price": 62265.16,
+      "low_price": 56310.71,
+      "price_gram_24k": 1912.49,
+      "price_gram_22k": 1751.84
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62034.57,
+      "open_price": 63173.24,
+      "high_price": 62471.77,
+      "low_price": 59969.12,
+      "price_gram_24k": 1975.6,
+      "price_gram_22k": 1809.65
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60772.06,
+      "open_price": 60585.53,
+      "high_price": 61542.81,
+      "low_price": 58171.91,
+      "price_gram_24k": 1944.26,
+      "price_gram_22k": 1780.94
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60804.79,
+      "open_price": 62053.17,
+      "high_price": 62049.7,
+      "low_price": 57276.72,
+      "price_gram_24k": 1943.45,
+      "price_gram_22k": 1780.2
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61764.32,
+      "open_price": 60755.75,
+      "high_price": 63562.01,
+      "low_price": 59505.68,
+      "price_gram_24k": 1976.16,
+      "price_gram_22k": 1810.16
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60240.3,
+      "open_price": 59838.08,
+      "high_price": 62242.75,
+      "low_price": 56197.49,
+      "price_gram_24k": 1927,
+      "price_gram_22k": 1765.13
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58765.36,
+      "open_price": 59453.4,
+      "high_price": 61971.83,
+      "low_price": 58644.12,
+      "price_gram_24k": 1940.73,
+      "price_gram_22k": 1777.71
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60519.59,
+      "open_price": 63533.02,
+      "high_price": 63927.61,
+      "low_price": 60738.91,
+      "price_gram_24k": 1987.93,
+      "price_gram_22k": 1820.94
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60070.81,
+      "open_price": 60523.53,
+      "high_price": 62292.31,
+      "low_price": 57769.18,
+      "price_gram_24k": 1926.47,
+      "price_gram_22k": 1764.65
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 63176.5,
+      "open_price": 59910.58,
+      "high_price": 62733.17,
+      "low_price": 60277.18,
+      "price_gram_24k": 1974.39,
+      "price_gram_22k": 1808.54
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62466.96,
+      "open_price": 61583.96,
+      "high_price": 62324.56,
+      "low_price": 56864.8,
+      "price_gram_24k": 1956.99,
+      "price_gram_22k": 1792.6
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59483.58,
+      "open_price": 60684.95,
+      "high_price": 63501.8,
+      "low_price": 59574.61,
+      "price_gram_24k": 1982.2,
+      "price_gram_22k": 1815.7
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59999.05,
+      "open_price": 61710.57,
+      "high_price": 63023.71,
+      "low_price": 56487.59,
+      "price_gram_24k": 1933.86,
+      "price_gram_22k": 1771.42
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60798.82,
+      "open_price": 62125.21,
+      "high_price": 61570.32,
+      "low_price": 59496.72,
+      "price_gram_24k": 1957.39,
+      "price_gram_22k": 1792.97
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58113.05,
+      "open_price": 58160.83,
+      "high_price": 63414.34,
+      "low_price": 56653.43,
+      "price_gram_24k": 1930.87,
+      "price_gram_22k": 1768.68
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59769.87,
+      "open_price": 58940.69,
+      "high_price": 61569.38,
+      "low_price": 57011.19,
+      "price_gram_24k": 1913.42,
+      "price_gram_22k": 1752.69
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59392.58,
+      "open_price": 59628.43,
+      "high_price": 61907.38,
+      "low_price": 59847.16,
+      "price_gram_24k": 1945.85,
+      "price_gram_22k": 1782.4
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61262,
+      "open_price": 61250.46,
+      "high_price": 62130.65,
+      "low_price": 57162.45,
+      "price_gram_24k": 1952.17,
+      "price_gram_22k": 1788.19
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60258.5,
+      "open_price": 60978.13,
+      "high_price": 61848.94,
+      "low_price": 57358.54,
+      "price_gram_24k": 1948.87,
+      "price_gram_22k": 1785.16
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59700.72,
+      "open_price": 60902.09,
+      "high_price": 61875.96,
+      "low_price": 59052.39,
+      "price_gram_24k": 1930.79,
+      "price_gram_22k": 1768.6
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60106.36,
+      "open_price": 58423.41,
+      "high_price": 61069.15,
+      "low_price": 59497.97,
+      "price_gram_24k": 1943.55,
+      "price_gram_22k": 1780.29
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59125.85,
+      "open_price": 60212.45,
+      "high_price": 62296.34,
+      "low_price": 59844.56,
+      "price_gram_24k": 1970.68,
+      "price_gram_22k": 1805.14
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61928.32,
+      "open_price": 61519.32,
+      "high_price": 61298.77,
+      "low_price": 57181.62,
+      "price_gram_24k": 1960.81,
+      "price_gram_22k": 1796.1
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59819.36,
+      "open_price": 62388.39,
+      "high_price": 62503.54,
+      "low_price": 59349.8,
+      "price_gram_24k": 1977.91,
+      "price_gram_22k": 1811.77
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 61103,
+      "open_price": 57900.93,
+      "high_price": 60307.87,
+      "low_price": 57575.84,
+      "price_gram_24k": 1923.82,
+      "price_gram_22k": 1762.22
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 58240.13,
+      "open_price": 60246.85,
+      "high_price": 62220.71,
+      "low_price": 58735.01,
+      "price_gram_24k": 1922.22,
+      "price_gram_22k": 1760.75
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 59905.51,
+      "open_price": 59010.91,
+      "high_price": 63584.22,
+      "low_price": 57756.51,
+      "price_gram_24k": 1934.45,
+      "price_gram_22k": 1771.96
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 60465.37,
+      "open_price": 60049.99,
+      "high_price": 61298.07,
+      "low_price": 57413.37,
+      "price_gram_24k": 1928.64,
+      "price_gram_22k": 1766.63
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 62535.54,
+      "open_price": 60751.18,
+      "high_price": 60733.89,
+      "low_price": 57742.84,
+      "price_gram_24k": 1955.41,
+      "price_gram_22k": 1791.16
+    },
+    {
+      "metal": "XAG",
+      "currency": "INR",
+      "prev_close_price": 63025.31,
+      "open_price": 60283.63,
+      "high_price": 64847.14,
+      "low_price": 60982.99,
+      "price_gram_24k": 1985.95,
+      "price_gram_22k": 1819.13
+    }
+  ],
+  "XPT": [
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 864696.02,
+      "open_price": 860799.47,
+      "high_price": 940024.06,
+      "low_price": 834762.94,
+      "price_gram_24k": 28562.95,
+      "price_gram_22k": 26163.66
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 900942.76,
+      "open_price": 895262.94,
+      "high_price": 918739.2,
+      "low_price": 894702.54,
+      "price_gram_24k": 29471.03,
+      "price_gram_22k": 26995.46
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 915145.94,
+      "open_price": 879546.36,
+      "high_price": 938283.43,
+      "low_price": 853651.24,
+      "price_gram_24k": 28965.92,
+      "price_gram_22k": 26532.78
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 891949.05,
+      "open_price": 922529.84,
+      "high_price": 944240.78,
+      "low_price": 866899.54,
+      "price_gram_24k": 29363.18,
+      "price_gram_22k": 26896.67
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 909083.09,
+      "open_price": 863164.91,
+      "high_price": 936935.79,
+      "low_price": 860597.4,
+      "price_gram_24k": 28493.57,
+      "price_gram_22k": 26100.11
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 881265.86,
+      "open_price": 886577.07,
+      "high_price": 933026.71,
+      "low_price": 863327.37,
+      "price_gram_24k": 28790.69,
+      "price_gram_22k": 26372.27
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 900770.02,
+      "open_price": 896187.22,
+      "high_price": 902854.75,
+      "low_price": 875911.3,
+      "price_gram_24k": 28694.44,
+      "price_gram_22k": 26284.11
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 876971.05,
+      "open_price": 893853.89,
+      "high_price": 941332.07,
+      "low_price": 888613.93,
+      "price_gram_24k": 28701.5,
+      "price_gram_22k": 26290.57
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 910943.59,
+      "open_price": 917369.8,
+      "high_price": 901942.56,
+      "low_price": 843973.18,
+      "price_gram_24k": 28911.52,
+      "price_gram_22k": 26482.95
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 911689.75,
+      "open_price": 932735.04,
+      "high_price": 911392.14,
+      "low_price": 874459.06,
+      "price_gram_24k": 29314.78,
+      "price_gram_22k": 26852.34
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 908899.16,
+      "open_price": 890303.66,
+      "high_price": 907593.86,
+      "low_price": 862023.88,
+      "price_gram_24k": 29011.95,
+      "price_gram_22k": 26574.95
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 875601.62,
+      "open_price": 912232.77,
+      "high_price": 933828.86,
+      "low_price": 865379.96,
+      "price_gram_24k": 28762.46,
+      "price_gram_22k": 26346.41
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 884578.79,
+      "open_price": 904018.51,
+      "high_price": 916470,
+      "low_price": 868719.51,
+      "price_gram_24k": 29077.58,
+      "price_gram_22k": 26635.06
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 913319.13,
+      "open_price": 922782.68,
+      "high_price": 954844.77,
+      "low_price": 867002.44,
+      "price_gram_24k": 29360.15,
+      "price_gram_22k": 26893.9
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 861429.38,
+      "open_price": 872679.93,
+      "high_price": 918865,
+      "low_price": 851656.61,
+      "price_gram_24k": 28501.91,
+      "price_gram_22k": 26107.75
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 910756.25,
+      "open_price": 890184.39,
+      "high_price": 945815.85,
+      "low_price": 888162.99,
+      "price_gram_24k": 28727.43,
+      "price_gram_22k": 26314.33
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 881987.49,
+      "open_price": 921703.62,
+      "high_price": 961991.69,
+      "low_price": 892609.34,
+      "price_gram_24k": 29256.37,
+      "price_gram_22k": 26798.83
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 898555.03,
+      "open_price": 888324.03,
+      "high_price": 946377.74,
+      "low_price": 864163.91,
+      "price_gram_24k": 29109.01,
+      "price_gram_22k": 26663.85
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 893750.38,
+      "open_price": 931864.07,
+      "high_price": 932661.85,
+      "low_price": 864891.91,
+      "price_gram_24k": 29404.45,
+      "price_gram_22k": 26934.48
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 892584.34,
+      "open_price": 901036.33,
+      "high_price": 950816.69,
+      "low_price": 884100.88,
+      "price_gram_24k": 29413.35,
+      "price_gram_22k": 26942.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 942740.09,
+      "open_price": 905266.58,
+      "high_price": 919740.69,
+      "low_price": 879121.48,
+      "price_gram_24k": 29475.54,
+      "price_gram_22k": 26999.59
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 937685.08,
+      "open_price": 922267.69,
+      "high_price": 950222.92,
+      "low_price": 862249.78,
+      "price_gram_24k": 29466.37,
+      "price_gram_22k": 26991.19
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 896699.2,
+      "open_price": 903481.82,
+      "high_price": 941669.42,
+      "low_price": 899167.72,
+      "price_gram_24k": 29181.19,
+      "price_gram_22k": 26729.97
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 897964.92,
+      "open_price": 883831.2,
+      "high_price": 886453.07,
+      "low_price": 850115.97,
+      "price_gram_24k": 28409.9,
+      "price_gram_22k": 26023.47
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 886450.03,
+      "open_price": 893997.26,
+      "high_price": 900477.31,
+      "low_price": 842678.92,
+      "price_gram_24k": 28381.69,
+      "price_gram_22k": 25997.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 913065.19,
+      "open_price": 888675.78,
+      "high_price": 920770.35,
+      "low_price": 880952.85,
+      "price_gram_24k": 29400.1,
+      "price_gram_22k": 26930.49
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 872357.98,
+      "open_price": 870030.23,
+      "high_price": 941484.82,
+      "low_price": 886301.27,
+      "price_gram_24k": 28996.15,
+      "price_gram_22k": 26560.47
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 898435.81,
+      "open_price": 900339.64,
+      "high_price": 928413.61,
+      "low_price": 870182.68,
+      "price_gram_24k": 29045.9,
+      "price_gram_22k": 26606.04
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 885252.74,
+      "open_price": 905549.72,
+      "high_price": 945260.9,
+      "low_price": 905889.92,
+      "price_gram_24k": 29386.06,
+      "price_gram_22k": 26917.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 897910.76,
+      "open_price": 902701.67,
+      "high_price": 928543.83,
+      "low_price": 832016.18,
+      "price_gram_24k": 28600.29,
+      "price_gram_22k": 26197.87
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 860046.32,
+      "open_price": 880769.07,
+      "high_price": 908707.27,
+      "low_price": 874510.88,
+      "price_gram_24k": 28649.1,
+      "price_gram_22k": 26242.58
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 930003.61,
+      "open_price": 886680.17,
+      "high_price": 961468.9,
+      "low_price": 849414.08,
+      "price_gram_24k": 29247.93,
+      "price_gram_22k": 26791.1
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 892077.8,
+      "open_price": 867025.79,
+      "high_price": 920522.03,
+      "low_price": 843469.81,
+      "price_gram_24k": 28744.85,
+      "price_gram_22k": 26330.28
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 904240.9,
+      "open_price": 889968.75,
+      "high_price": 959365.79,
+      "low_price": 852863.49,
+      "price_gram_24k": 29139.58,
+      "price_gram_22k": 26691.86
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 878284.18,
+      "open_price": 927036.85,
+      "high_price": 963419.61,
+      "low_price": 904153.2,
+      "price_gram_24k": 29238.41,
+      "price_gram_22k": 26782.38
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 875049.37,
+      "open_price": 896246.22,
+      "high_price": 901606.05,
+      "low_price": 887931.73,
+      "price_gram_24k": 29078.65,
+      "price_gram_22k": 26636.04
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 876180.2,
+      "open_price": 896347.92,
+      "high_price": 906071.67,
+      "low_price": 873383.04,
+      "price_gram_24k": 28981.69,
+      "price_gram_22k": 26547.23
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 866281.43,
+      "open_price": 872776.6,
+      "high_price": 899511.57,
+      "low_price": 847569.69,
+      "price_gram_24k": 28513.25,
+      "price_gram_22k": 26118.14
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 936283.27,
+      "open_price": 906634.54,
+      "high_price": 926832.51,
+      "low_price": 875583.85,
+      "price_gram_24k": 29344.33,
+      "price_gram_22k": 26879.41
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 907998.45,
+      "open_price": 874284.93,
+      "high_price": 899135.44,
+      "low_price": 882983.15,
+      "price_gram_24k": 28599.49,
+      "price_gram_22k": 26197.13
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 881391.29,
+      "open_price": 869450.8,
+      "high_price": 923459.6,
+      "low_price": 877406.78,
+      "price_gram_24k": 28338.24,
+      "price_gram_22k": 25957.83
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 878433.92,
+      "open_price": 907309.54,
+      "high_price": 920468.6,
+      "low_price": 876918.08,
+      "price_gram_24k": 28705.93,
+      "price_gram_22k": 26294.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 876008.85,
+      "open_price": 874281.89,
+      "high_price": 894641.57,
+      "low_price": 850165.64,
+      "price_gram_24k": 28637.19,
+      "price_gram_22k": 26231.67
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 898283.63,
+      "open_price": 886064.82,
+      "high_price": 925125.92,
+      "low_price": 866590.24,
+      "price_gram_24k": 28904.53,
+      "price_gram_22k": 26476.55
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 924865.37,
+      "open_price": 869095.63,
+      "high_price": 914181.38,
+      "low_price": 883132.47,
+      "price_gram_24k": 28926.12,
+      "price_gram_22k": 26496.33
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 927791.99,
+      "open_price": 898507.35,
+      "high_price": 946161.59,
+      "low_price": 870662.06,
+      "price_gram_24k": 29410.9,
+      "price_gram_22k": 26940.38
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 884917.31,
+      "open_price": 929956.62,
+      "high_price": 926040.26,
+      "low_price": 884859.67,
+      "price_gram_24k": 29333.65,
+      "price_gram_22k": 26869.62
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 876229.96,
+      "open_price": 891659.23,
+      "high_price": 918965.55,
+      "low_price": 872798.12,
+      "price_gram_24k": 28547.74,
+      "price_gram_22k": 26149.73
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 908006.78,
+      "open_price": 896434.64,
+      "high_price": 928001.1,
+      "low_price": 851562.87,
+      "price_gram_24k": 28976.16,
+      "price_gram_22k": 26542.16
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 882733.74,
+      "open_price": 919684.94,
+      "high_price": 927667.26,
+      "low_price": 837547.51,
+      "price_gram_24k": 28791.09,
+      "price_gram_22k": 26372.64
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 911283.49,
+      "open_price": 904321.6,
+      "high_price": 925131.43,
+      "low_price": 882830.84,
+      "price_gram_24k": 29324.06,
+      "price_gram_22k": 26860.84
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 891786.93,
+      "open_price": 893131.2,
+      "high_price": 938904.63,
+      "low_price": 885353.93,
+      "price_gram_24k": 29275.22,
+      "price_gram_22k": 26816.1
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 894043.17,
+      "open_price": 915887.53,
+      "high_price": 937006.13,
+      "low_price": 870018.63,
+      "price_gram_24k": 29209.01,
+      "price_gram_22k": 26755.45
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 898090.54,
+      "open_price": 855268.92,
+      "high_price": 915357.43,
+      "low_price": 841406.64,
+      "price_gram_24k": 28448.3,
+      "price_gram_22k": 26058.64
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 902076.42,
+      "open_price": 882787.88,
+      "high_price": 936276.81,
+      "low_price": 900804.5,
+      "price_gram_24k": 29379.7,
+      "price_gram_22k": 26911.81
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 907096.55,
+      "open_price": 891587.48,
+      "high_price": 908299.88,
+      "low_price": 865711.98,
+      "price_gram_24k": 29244.62,
+      "price_gram_22k": 26788.07
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 898856.35,
+      "open_price": 868839.09,
+      "high_price": 899816.38,
+      "low_price": 830691.82,
+      "price_gram_24k": 28417.93,
+      "price_gram_22k": 26030.82
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 915097.96,
+      "open_price": 926149.84,
+      "high_price": 939253.6,
+      "low_price": 901032.82,
+      "price_gram_24k": 29069.37,
+      "price_gram_22k": 26627.54
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 916154.23,
+      "open_price": 911411.42,
+      "high_price": 946707.17,
+      "low_price": 853585.71,
+      "price_gram_24k": 28993.86,
+      "price_gram_22k": 26558.38
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 911681.53,
+      "open_price": 863740.38,
+      "high_price": 946463.25,
+      "low_price": 879467.52,
+      "price_gram_24k": 28719.28,
+      "price_gram_22k": 26306.86
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 928611.93,
+      "open_price": 914324.64,
+      "high_price": 939234.96,
+      "low_price": 876907.09,
+      "price_gram_24k": 29034.53,
+      "price_gram_22k": 26595.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 875142.16,
+      "open_price": 908214.37,
+      "high_price": 940118.48,
+      "low_price": 879479.95,
+      "price_gram_24k": 28687.06,
+      "price_gram_22k": 26277.35
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 909024.31,
+      "open_price": 901494.18,
+      "high_price": 916298.32,
+      "low_price": 847177.83,
+      "price_gram_24k": 28448.46,
+      "price_gram_22k": 26058.79
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 895453.55,
+      "open_price": 885255.66,
+      "high_price": 921166.09,
+      "low_price": 868192.48,
+      "price_gram_24k": 29265.94,
+      "price_gram_22k": 26807.6
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 937495.37,
+      "open_price": 904064.9,
+      "high_price": 950084.81,
+      "low_price": 892924.61,
+      "price_gram_24k": 29442.27,
+      "price_gram_22k": 26969.12
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 887106.38,
+      "open_price": 927407.76,
+      "high_price": 912078.07,
+      "low_price": 896827.68,
+      "price_gram_24k": 29367.26,
+      "price_gram_22k": 26900.41
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 903624.98,
+      "open_price": 902567.12,
+      "high_price": 932641.52,
+      "low_price": 880196.78,
+      "price_gram_24k": 28589.01,
+      "price_gram_22k": 26187.53
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 871436.3,
+      "open_price": 872500.87,
+      "high_price": 928282.53,
+      "low_price": 860237.55,
+      "price_gram_24k": 28900.91,
+      "price_gram_22k": 26473.23
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 887494.55,
+      "open_price": 926161.63,
+      "high_price": 919708.17,
+      "low_price": 886723.56,
+      "price_gram_24k": 29158.28,
+      "price_gram_22k": 26708.98
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 908154.12,
+      "open_price": 902900.9,
+      "high_price": 941945.06,
+      "low_price": 845916.76,
+      "price_gram_24k": 28840.21,
+      "price_gram_22k": 26417.63
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 892703.81,
+      "open_price": 891800.05,
+      "high_price": 942072.54,
+      "low_price": 849154.9,
+      "price_gram_24k": 28570.89,
+      "price_gram_22k": 26170.94
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 897271.26,
+      "open_price": 895136.16,
+      "high_price": 904541.09,
+      "low_price": 862860.1,
+      "price_gram_24k": 28932.81,
+      "price_gram_22k": 26502.45
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 881940.75,
+      "open_price": 904419.79,
+      "high_price": 932095.05,
+      "low_price": 890592.31,
+      "price_gram_24k": 28767.19,
+      "price_gram_22k": 26350.75
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 880962.24,
+      "open_price": 864886.23,
+      "high_price": 916372.85,
+      "low_price": 852675.31,
+      "price_gram_24k": 28513.44,
+      "price_gram_22k": 26118.31
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 901424.91,
+      "open_price": 865276.24,
+      "high_price": 887478.6,
+      "low_price": 875328.76,
+      "price_gram_24k": 28398.26,
+      "price_gram_22k": 26012.81
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 906448.69,
+      "open_price": 852185.03,
+      "high_price": 906894.15,
+      "low_price": 862319.85,
+      "price_gram_24k": 28399.06,
+      "price_gram_22k": 26013.54
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 891993.72,
+      "open_price": 887102.79,
+      "high_price": 921574.25,
+      "low_price": 856062.11,
+      "price_gram_24k": 28613.32,
+      "price_gram_22k": 26209.8
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 874915.95,
+      "open_price": 905554.63,
+      "high_price": 924614.01,
+      "low_price": 826419.13,
+      "price_gram_24k": 28448.11,
+      "price_gram_22k": 26058.47
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 902255.59,
+      "open_price": 905060.27,
+      "high_price": 900021.19,
+      "low_price": 884769.11,
+      "price_gram_24k": 28704.45,
+      "price_gram_22k": 26293.28
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 908916.74,
+      "open_price": 917499.06,
+      "high_price": 948308.86,
+      "low_price": 872679.65,
+      "price_gram_24k": 28762.29,
+      "price_gram_22k": 26346.26
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 919791.4,
+      "open_price": 890214.25,
+      "high_price": 946706.45,
+      "low_price": 856082.35,
+      "price_gram_24k": 29113.39,
+      "price_gram_22k": 26667.87
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 862217.63,
+      "open_price": 904926.78,
+      "high_price": 943034.21,
+      "low_price": 857768.39,
+      "price_gram_24k": 28630.2,
+      "price_gram_22k": 26225.26
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 899643.84,
+      "open_price": 919554.16,
+      "high_price": 917731.64,
+      "low_price": 873481.47,
+      "price_gram_24k": 29006.41,
+      "price_gram_22k": 26569.87
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 886089.75,
+      "open_price": 862445.03,
+      "high_price": 900799.23,
+      "low_price": 872838.07,
+      "price_gram_24k": 28427.38,
+      "price_gram_22k": 26039.48
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 918047.42,
+      "open_price": 868443.28,
+      "high_price": 923882.56,
+      "low_price": 859620.11,
+      "price_gram_24k": 28859.97,
+      "price_gram_22k": 26435.73
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 889425.24,
+      "open_price": 868718,
+      "high_price": 925750.04,
+      "low_price": 836757.75,
+      "price_gram_24k": 28387.59,
+      "price_gram_22k": 26003.03
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 872041.98,
+      "open_price": 921628.25,
+      "high_price": 950869.32,
+      "low_price": 883307.09,
+      "price_gram_24k": 29028.78,
+      "price_gram_22k": 26590.36
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 891387.42,
+      "open_price": 886639.61,
+      "high_price": 933723.16,
+      "low_price": 870817.28,
+      "price_gram_24k": 29246.09,
+      "price_gram_22k": 26789.42
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 877719.49,
+      "open_price": 910894.59,
+      "high_price": 914775.25,
+      "low_price": 839519,
+      "price_gram_24k": 28784.91,
+      "price_gram_22k": 26366.98
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 862515.44,
+      "open_price": 858592.75,
+      "high_price": 918225,
+      "low_price": 851855.14,
+      "price_gram_24k": 28380.81,
+      "price_gram_22k": 25996.82
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 932821.37,
+      "open_price": 916304.98,
+      "high_price": 914580.31,
+      "low_price": 893626.53,
+      "price_gram_24k": 29403.4,
+      "price_gram_22k": 26933.51
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 886426.06,
+      "open_price": 887617.13,
+      "high_price": 921315.53,
+      "low_price": 861798.14,
+      "price_gram_24k": 28344.52,
+      "price_gram_22k": 25963.58
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 881927.78,
+      "open_price": 888757.83,
+      "high_price": 953243.24,
+      "low_price": 897949.67,
+      "price_gram_24k": 29282.71,
+      "price_gram_22k": 26822.96
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 887112.8,
+      "open_price": 897568.18,
+      "high_price": 914994.42,
+      "low_price": 894397.66,
+      "price_gram_24k": 29235.16,
+      "price_gram_22k": 26779.41
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 863909.34,
+      "open_price": 906295.04,
+      "high_price": 899716.32,
+      "low_price": 879509.45,
+      "price_gram_24k": 28726.27,
+      "price_gram_22k": 26313.26
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 895286.16,
+      "open_price": 872478.34,
+      "high_price": 886453.95,
+      "low_price": 878574.78,
+      "price_gram_24k": 28560.06,
+      "price_gram_22k": 26161.01
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 932626.35,
+      "open_price": 875925.81,
+      "high_price": 946894.91,
+      "low_price": 893201.88,
+      "price_gram_24k": 29148.39,
+      "price_gram_22k": 26699.93
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 868220.74,
+      "open_price": 907930.28,
+      "high_price": 924559.9,
+      "low_price": 886306.48,
+      "price_gram_24k": 28657.36,
+      "price_gram_22k": 26250.14
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 915272.61,
+      "open_price": 884887.71,
+      "high_price": 916440.63,
+      "low_price": 905746.18,
+      "price_gram_24k": 29219.66,
+      "price_gram_22k": 26765.21
+    },
+    {
+      "metal": "XPT",
+      "currency": "INR",
+      "prev_close_price": 882282.22,
+      "open_price": 916337.75,
+      "high_price": 917605.11,
+      "low_price": 899679.83,
+      "price_gram_24k": 29199.3,
+      "price_gram_22k": 26746.56
+    }
+  ],
+  "XPD": [
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1149973.03,
+      "open_price": 1099541.25,
+      "high_price": 1149884.48,
+      "low_price": 1100798.55,
+      "price_gram_24k": 36286.67,
+      "price_gram_22k": 33238.59
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1137116.44,
+      "open_price": 1096977.55,
+      "high_price": 1124412.17,
+      "low_price": 1086491.31,
+      "price_gram_24k": 35848.74,
+      "price_gram_22k": 32837.45
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1157235.94,
+      "open_price": 1123784.8,
+      "high_price": 1173811.95,
+      "low_price": 1117867.27,
+      "price_gram_24k": 36335.84,
+      "price_gram_22k": 33283.63
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1075204.58,
+      "open_price": 1122283.79,
+      "high_price": 1130327.66,
+      "low_price": 1067104.6,
+      "price_gram_24k": 35626.78,
+      "price_gram_22k": 32634.13
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1083724.46,
+      "open_price": 1078288.13,
+      "high_price": 1150143.13,
+      "low_price": 1051735.84,
+      "price_gram_24k": 35852.42,
+      "price_gram_22k": 32840.82
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1115203.26,
+      "open_price": 1092121.29,
+      "high_price": 1147799.36,
+      "low_price": 1086651.84,
+      "price_gram_24k": 36000.91,
+      "price_gram_22k": 32976.83
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1088791.87,
+      "open_price": 1134137.33,
+      "high_price": 1177105.11,
+      "low_price": 1059941.03,
+      "price_gram_24k": 35953.15,
+      "price_gram_22k": 32933.09
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1133927.96,
+      "open_price": 1153342.61,
+      "high_price": 1197430.48,
+      "low_price": 1067057.55,
+      "price_gram_24k": 36477.09,
+      "price_gram_22k": 33413.01
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1129984.69,
+      "open_price": 1119678.98,
+      "high_price": 1163113.41,
+      "low_price": 1079085.51,
+      "price_gram_24k": 35382.34,
+      "price_gram_22k": 32410.22
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1126839.52,
+      "open_price": 1134302.32,
+      "high_price": 1185773.27,
+      "low_price": 1053182.7,
+      "price_gram_24k": 36115.57,
+      "price_gram_22k": 33081.86
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1110431.45,
+      "open_price": 1121084.49,
+      "high_price": 1118363.92,
+      "low_price": 1073023.27,
+      "price_gram_24k": 35586.41,
+      "price_gram_22k": 32597.15
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1097390.65,
+      "open_price": 1069224.4,
+      "high_price": 1166165.98,
+      "low_price": 1059412.79,
+      "price_gram_24k": 35353.94,
+      "price_gram_22k": 32384.21
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1131838.68,
+      "open_price": 1079808.44,
+      "high_price": 1105329.3,
+      "low_price": 1054516.99,
+      "price_gram_24k": 35594.72,
+      "price_gram_22k": 32604.76
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1111013.24,
+      "open_price": 1114301.22,
+      "high_price": 1179568.53,
+      "low_price": 1097498.25,
+      "price_gram_24k": 36404.54,
+      "price_gram_22k": 33346.56
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1121902.63,
+      "open_price": 1149838.3,
+      "high_price": 1130984.32,
+      "low_price": 1065076.97,
+      "price_gram_24k": 35990.35,
+      "price_gram_22k": 32967.16
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1095554.56,
+      "open_price": 1088335.43,
+      "high_price": 1133335.07,
+      "low_price": 1077902.93,
+      "price_gram_24k": 35963.87,
+      "price_gram_22k": 32942.9
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1101947.77,
+      "open_price": 1143697.82,
+      "high_price": 1181033.83,
+      "low_price": 1072359.62,
+      "price_gram_24k": 36637.81,
+      "price_gram_22k": 33560.23
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1148655.08,
+      "open_price": 1120138.7,
+      "high_price": 1188275.32,
+      "low_price": 1074010.21,
+      "price_gram_24k": 36401.33,
+      "price_gram_22k": 33343.62
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1100466.76,
+      "open_price": 1108408.8,
+      "high_price": 1152910.53,
+      "low_price": 1076344.85,
+      "price_gram_24k": 35845.34,
+      "price_gram_22k": 32834.33
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1093683.71,
+      "open_price": 1111398.22,
+      "high_price": 1128512.22,
+      "low_price": 1090798.62,
+      "price_gram_24k": 36210.93,
+      "price_gram_22k": 33169.21
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1112468.14,
+      "open_price": 1122195.02,
+      "high_price": 1197252.05,
+      "low_price": 1130982.02,
+      "price_gram_24k": 36701.25,
+      "price_gram_22k": 33618.35
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1090651.77,
+      "open_price": 1067795.12,
+      "high_price": 1144428.11,
+      "low_price": 1077485.49,
+      "price_gram_24k": 35558.32,
+      "price_gram_22k": 32571.42
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1129391.39,
+      "open_price": 1106604.46,
+      "high_price": 1158311.78,
+      "low_price": 1054554.7,
+      "price_gram_24k": 35556.59,
+      "price_gram_22k": 32569.84
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1126618.59,
+      "open_price": 1107297.17,
+      "high_price": 1158443.83,
+      "low_price": 1115592.42,
+      "price_gram_24k": 36443.94,
+      "price_gram_22k": 33382.65
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1065645.54,
+      "open_price": 1091614.82,
+      "high_price": 1164744.34,
+      "low_price": 1035400.9,
+      "price_gram_24k": 35473.7,
+      "price_gram_22k": 32493.91
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1128723.5,
+      "open_price": 1126733.26,
+      "high_price": 1143759.03,
+      "low_price": 1069232.6,
+      "price_gram_24k": 35920.88,
+      "price_gram_22k": 32903.53
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1128597.28,
+      "open_price": 1129957.56,
+      "high_price": 1156829.72,
+      "low_price": 1059167.41,
+      "price_gram_24k": 36030.55,
+      "price_gram_22k": 33003.98
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1120738.12,
+      "open_price": 1118797.73,
+      "high_price": 1179167.36,
+      "low_price": 1095293.59,
+      "price_gram_24k": 35788.41,
+      "price_gram_22k": 32782.18
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1096156.36,
+      "open_price": 1142686.93,
+      "high_price": 1150234,
+      "low_price": 1051850.84,
+      "price_gram_24k": 35981.37,
+      "price_gram_22k": 32958.93
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1128660.01,
+      "open_price": 1142954.22,
+      "high_price": 1180222.57,
+      "low_price": 1080474.36,
+      "price_gram_24k": 36633.67,
+      "price_gram_22k": 33556.44
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1143028.75,
+      "open_price": 1092088.3,
+      "high_price": 1185701.28,
+      "low_price": 1051577.39,
+      "price_gram_24k": 35998.96,
+      "price_gram_22k": 32975.05
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1101463.45,
+      "open_price": 1103558.02,
+      "high_price": 1135515.61,
+      "low_price": 1070718.44,
+      "price_gram_24k": 35902.02,
+      "price_gram_22k": 32886.25
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1069349.83,
+      "open_price": 1073150.61,
+      "high_price": 1107820.24,
+      "low_price": 1067572.83,
+      "price_gram_24k": 35616.48,
+      "price_gram_22k": 32624.7
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1115716,
+      "open_price": 1111251.94,
+      "high_price": 1164479.61,
+      "low_price": 1031986.08,
+      "price_gram_24k": 35331.9,
+      "price_gram_22k": 32364.02
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1104954.04,
+      "open_price": 1066363.54,
+      "high_price": 1102200.31,
+      "low_price": 1062395.49,
+      "price_gram_24k": 35400.39,
+      "price_gram_22k": 32426.76
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1125297.11,
+      "open_price": 1086058.4,
+      "high_price": 1175442.93,
+      "low_price": 1039306.68,
+      "price_gram_24k": 35819.16,
+      "price_gram_22k": 32810.35
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1102460.07,
+      "open_price": 1124726.28,
+      "high_price": 1191153.74,
+      "low_price": 1063117.83,
+      "price_gram_24k": 36362.39,
+      "price_gram_22k": 33307.95
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1148425.08,
+      "open_price": 1152851.57,
+      "high_price": 1145602.89,
+      "low_price": 1117221.05,
+      "price_gram_24k": 36313.48,
+      "price_gram_22k": 33263.15
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1121197.24,
+      "open_price": 1085265.96,
+      "high_price": 1151562.09,
+      "low_price": 1037859.59,
+      "price_gram_24k": 35401.83,
+      "price_gram_22k": 32428.08
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1106353.51,
+      "open_price": 1169556.79,
+      "high_price": 1184339.95,
+      "low_price": 1081479.95,
+      "price_gram_24k": 36560.07,
+      "price_gram_22k": 33489.02
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1102282.39,
+      "open_price": 1137493.83,
+      "high_price": 1150762.15,
+      "low_price": 1053261.47,
+      "price_gram_24k": 35815,
+      "price_gram_22k": 32806.54
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1097392.17,
+      "open_price": 1150188.48,
+      "high_price": 1163003.53,
+      "low_price": 1112799.61,
+      "price_gram_24k": 35975.23,
+      "price_gram_22k": 32953.31
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1114258.63,
+      "open_price": 1099062.34,
+      "high_price": 1125743.84,
+      "low_price": 1046884.63,
+      "price_gram_24k": 36095.98,
+      "price_gram_22k": 33063.92
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1101843.81,
+      "open_price": 1147124.27,
+      "high_price": 1145417.49,
+      "low_price": 1115244.11,
+      "price_gram_24k": 36571.7,
+      "price_gram_22k": 33499.68
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1099243.98,
+      "open_price": 1073704.05,
+      "high_price": 1107302.66,
+      "low_price": 1051609.21,
+      "price_gram_24k": 35605.18,
+      "price_gram_22k": 32614.34
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1118822,
+      "open_price": 1085983.33,
+      "high_price": 1127292.69,
+      "low_price": 1108535.96,
+      "price_gram_24k": 36080.25,
+      "price_gram_22k": 33049.51
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1064759.59,
+      "open_price": 1107742.34,
+      "high_price": 1107056.07,
+      "low_price": 1077372.25,
+      "price_gram_24k": 35478.2,
+      "price_gram_22k": 32498.03
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1105150.99,
+      "open_price": 1108497.48,
+      "high_price": 1129603.85,
+      "low_price": 1080208.92,
+      "price_gram_24k": 36156.72,
+      "price_gram_22k": 33119.56
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1127689.42,
+      "open_price": 1089927.07,
+      "high_price": 1117958.56,
+      "low_price": 1057723.38,
+      "price_gram_24k": 35331.19,
+      "price_gram_22k": 32363.37
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1126944.78,
+      "open_price": 1095074.82,
+      "high_price": 1165605.16,
+      "low_price": 1064902.47,
+      "price_gram_24k": 36232.74,
+      "price_gram_22k": 33189.19
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1091566.72,
+      "open_price": 1093941.07,
+      "high_price": 1153998.78,
+      "low_price": 1090358.59,
+      "price_gram_24k": 36235.07,
+      "price_gram_22k": 33191.32
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1125330.73,
+      "open_price": 1134901.22,
+      "high_price": 1181137.44,
+      "low_price": 1098754.93,
+      "price_gram_24k": 36185.23,
+      "price_gram_22k": 33145.67
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1074513.89,
+      "open_price": 1130022.7,
+      "high_price": 1142013.58,
+      "low_price": 1102705.29,
+      "price_gram_24k": 35669.93,
+      "price_gram_22k": 32673.66
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1093478.21,
+      "open_price": 1122939.37,
+      "high_price": 1128134.8,
+      "low_price": 1067794.64,
+      "price_gram_24k": 36022.69,
+      "price_gram_22k": 32996.78
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1170638.68,
+      "open_price": 1121050.71,
+      "high_price": 1143912.54,
+      "low_price": 1091332.93,
+      "price_gram_24k": 36614.22,
+      "price_gram_22k": 33538.63
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1098769.34,
+      "open_price": 1125876.89,
+      "high_price": 1191908.82,
+      "low_price": 1100764.48,
+      "price_gram_24k": 36231.41,
+      "price_gram_22k": 33187.97
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1083973.1,
+      "open_price": 1107480.74,
+      "high_price": 1127140.88,
+      "low_price": 1054214.05,
+      "price_gram_24k": 35593.03,
+      "price_gram_22k": 32603.22
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1149980.86,
+      "open_price": 1116653.9,
+      "high_price": 1151211.32,
+      "low_price": 1113889.07,
+      "price_gram_24k": 36546.99,
+      "price_gram_22k": 33477.04
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1152667.44,
+      "open_price": 1146435.47,
+      "high_price": 1181169.34,
+      "low_price": 1124763.86,
+      "price_gram_24k": 36669.22,
+      "price_gram_22k": 33589.01
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1083866.22,
+      "open_price": 1061529.96,
+      "high_price": 1142768.83,
+      "low_price": 1089524.07,
+      "price_gram_24k": 35376.17,
+      "price_gram_22k": 32404.57
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1130918.48,
+      "open_price": 1136599.64,
+      "high_price": 1137719.79,
+      "low_price": 1107276.04,
+      "price_gram_24k": 36008.63,
+      "price_gram_22k": 32983.91
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1102062.65,
+      "open_price": 1151192.12,
+      "high_price": 1151295.88,
+      "low_price": 1080074.85,
+      "price_gram_24k": 36066.65,
+      "price_gram_22k": 33037.05
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1126113.6,
+      "open_price": 1109289.3,
+      "high_price": 1179596.74,
+      "low_price": 1091613.52,
+      "price_gram_24k": 35915.3,
+      "price_gram_22k": 32898.41
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1122037.84,
+      "open_price": 1062155.38,
+      "high_price": 1155232.95,
+      "low_price": 1083073.9,
+      "price_gram_24k": 35354.9,
+      "price_gram_22k": 32385.09
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1109428.18,
+      "open_price": 1153667.45,
+      "high_price": 1146148.64,
+      "low_price": 1117672.5,
+      "price_gram_24k": 36627.6,
+      "price_gram_22k": 33550.88
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1132121.95,
+      "open_price": 1110505.92,
+      "high_price": 1141066.35,
+      "low_price": 1102507.93,
+      "price_gram_24k": 35825.89,
+      "price_gram_22k": 32816.52
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1161423.73,
+      "open_price": 1161360.66,
+      "high_price": 1185228.45,
+      "low_price": 1101557.3,
+      "price_gram_24k": 36694.98,
+      "price_gram_22k": 33612.6
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1088191.69,
+      "open_price": 1152639.36,
+      "high_price": 1173632.36,
+      "low_price": 1112388.29,
+      "price_gram_24k": 36225.66,
+      "price_gram_22k": 33182.7
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1098809.14,
+      "open_price": 1107131.74,
+      "high_price": 1102076.07,
+      "low_price": 1069266.83,
+      "price_gram_24k": 35282.85,
+      "price_gram_22k": 32319.09
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1106383.51,
+      "open_price": 1100388.83,
+      "high_price": 1150926.26,
+      "low_price": 1077927.63,
+      "price_gram_24k": 35322.17,
+      "price_gram_22k": 32355.11
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1113615.02,
+      "open_price": 1098315.09,
+      "high_price": 1168459.63,
+      "low_price": 1071041.37,
+      "price_gram_24k": 35999.13,
+      "price_gram_22k": 32975.2
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1150945.6,
+      "open_price": 1134968.47,
+      "high_price": 1193770.47,
+      "low_price": 1115779.3,
+      "price_gram_24k": 36457.6,
+      "price_gram_22k": 33395.16
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1162367.53,
+      "open_price": 1158051.99,
+      "high_price": 1164918.53,
+      "low_price": 1120250.94,
+      "price_gram_24k": 36446.47,
+      "price_gram_22k": 33384.97
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1130466.38,
+      "open_price": 1078037.76,
+      "high_price": 1117511.43,
+      "low_price": 1040244.04,
+      "price_gram_24k": 35566.04,
+      "price_gram_22k": 32578.49
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1075515,
+      "open_price": 1087348.04,
+      "high_price": 1113315.37,
+      "low_price": 1034009.73,
+      "price_gram_24k": 35471.16,
+      "price_gram_22k": 32491.58
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1123373.21,
+      "open_price": 1081119.05,
+      "high_price": 1143675.83,
+      "low_price": 1039761.03,
+      "price_gram_24k": 35309.95,
+      "price_gram_22k": 32343.91
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1105681.17,
+      "open_price": 1140910.22,
+      "high_price": 1183859.82,
+      "low_price": 1063752.33,
+      "price_gram_24k": 36617.54,
+      "price_gram_22k": 33541.67
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1111549.62,
+      "open_price": 1085681.29,
+      "high_price": 1169737.1,
+      "low_price": 1066532.21,
+      "price_gram_24k": 35682.29,
+      "price_gram_22k": 32684.98
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1114451.47,
+      "open_price": 1092038.06,
+      "high_price": 1141621.58,
+      "low_price": 1092919.75,
+      "price_gram_24k": 35731.73,
+      "price_gram_22k": 32730.26
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1118257.13,
+      "open_price": 1071766.08,
+      "high_price": 1101243.12,
+      "low_price": 1068945.24,
+      "price_gram_24k": 35342.8,
+      "price_gram_22k": 32374
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1166983.97,
+      "open_price": 1120287.56,
+      "high_price": 1185267.52,
+      "low_price": 1085007.64,
+      "price_gram_24k": 36685.15,
+      "price_gram_22k": 33603.6
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1080201.08,
+      "open_price": 1096929.55,
+      "high_price": 1148822.03,
+      "low_price": 1085639.99,
+      "price_gram_24k": 35329.81,
+      "price_gram_22k": 32362.11
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1111138.83,
+      "open_price": 1111580.38,
+      "high_price": 1106421.51,
+      "low_price": 1074905.03,
+      "price_gram_24k": 35518.7,
+      "price_gram_22k": 32535.13
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1108786.75,
+      "open_price": 1086113.51,
+      "high_price": 1166046.35,
+      "low_price": 1114717.53,
+      "price_gram_24k": 35977.91,
+      "price_gram_22k": 32955.77
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1133558.1,
+      "open_price": 1096055.24,
+      "high_price": 1123912.17,
+      "low_price": 1065669.25,
+      "price_gram_24k": 35872.88,
+      "price_gram_22k": 32859.56
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1076876.32,
+      "open_price": 1115400.02,
+      "high_price": 1114530.94,
+      "low_price": 1055047.38,
+      "price_gram_24k": 35785.46,
+      "price_gram_22k": 32779.48
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1119581.17,
+      "open_price": 1118648.07,
+      "high_price": 1179118.07,
+      "low_price": 1079614.13,
+      "price_gram_24k": 36398.57,
+      "price_gram_22k": 33341.09
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1079141.46,
+      "open_price": 1075594.94,
+      "high_price": 1160905.62,
+      "low_price": 1030211.2,
+      "price_gram_24k": 35475.15,
+      "price_gram_22k": 32495.24
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1131362.5,
+      "open_price": 1085130.77,
+      "high_price": 1134939.29,
+      "low_price": 1094577.23,
+      "price_gram_24k": 35492.64,
+      "price_gram_22k": 32511.26
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1112990,
+      "open_price": 1090012.33,
+      "high_price": 1132971.47,
+      "low_price": 1068302.14,
+      "price_gram_24k": 35950.1,
+      "price_gram_22k": 32930.29
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1122482.49,
+      "open_price": 1096552.62,
+      "high_price": 1167919.62,
+      "low_price": 1050693.59,
+      "price_gram_24k": 35460.17,
+      "price_gram_22k": 32481.52
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1091700.28,
+      "open_price": 1112622.31,
+      "high_price": 1143607.69,
+      "low_price": 1046871.09,
+      "price_gram_24k": 36018.06,
+      "price_gram_22k": 32992.54
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1141445.53,
+      "open_price": 1140735.3,
+      "high_price": 1154307.38,
+      "low_price": 1114543.39,
+      "price_gram_24k": 36380.33,
+      "price_gram_22k": 33324.38
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1110718.51,
+      "open_price": 1115212.87,
+      "high_price": 1132866.64,
+      "low_price": 1092548.07,
+      "price_gram_24k": 35985.79,
+      "price_gram_22k": 32962.98
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1102839.43,
+      "open_price": 1093409.07,
+      "high_price": 1152517.68,
+      "low_price": 1091957.8,
+      "price_gram_24k": 35392.39,
+      "price_gram_22k": 32419.43
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1133215.98,
+      "open_price": 1113140.18,
+      "high_price": 1140901.37,
+      "low_price": 1107644.82,
+      "price_gram_24k": 36393.82,
+      "price_gram_22k": 33336.74
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1092500.47,
+      "open_price": 1124703.33,
+      "high_price": 1141719.62,
+      "low_price": 1073834.28,
+      "price_gram_24k": 35964.15,
+      "price_gram_22k": 32943.16
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1098920.65,
+      "open_price": 1107515.6,
+      "high_price": 1105857.86,
+      "low_price": 1035831.88,
+      "price_gram_24k": 35405.88,
+      "price_gram_22k": 32431.79
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1100799.07,
+      "open_price": 1136103.22,
+      "high_price": 1128365.02,
+      "low_price": 1059166.26,
+      "price_gram_24k": 35881.89,
+      "price_gram_22k": 32867.81
+    },
+    {
+      "metal": "XPD",
+      "currency": "INR",
+      "prev_close_price": 1145969.17,
+      "open_price": 1122890.78,
+      "high_price": 1131173.86,
+      "low_price": 1066707.75,
+      "price_gram_24k": 36128.36,
+      "price_gram_22k": 33093.58
+    }
+  ]
+}
